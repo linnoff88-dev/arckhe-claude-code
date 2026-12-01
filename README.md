@@ -1,3 +1,5 @@
+**Idiomas:** [Português](README.pt.md)
+
 
 # Claude Code (Unofficial Source Extraction)
 
