@@ -13,7 +13,7 @@
   "license": "SEE LICENSE IN README.md",
   "homepage": "https://github.com/anthropics/claude-code",
   "bugs": {
-    "url": "https://github.com/anthropics/claude-code/issues"
+    "url": "https://github.com/anthropics/arckhe-claude-code/issues"
   },
   "scripts": {
     "typecheck": "tsc --noEmit",

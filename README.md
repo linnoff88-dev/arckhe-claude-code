@@ -1,4 +1,4 @@
-**Idiomas:** [Português](README.pt.md)
+[![arckhe-claude-code — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-code/)
 
 
 # Claude Code (Unofficial Source Extraction)
@@ -13,7 +13,7 @@ This repository contains the extracted TypeScript source code of [Anthropic's Cl
 
 The source was obtained by unpacking the source map (`cli.js.map`) bundled with the officially published npm package.
 
-- **npm package:** [@anthropic-ai/claude-code v2.1.88](https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.88)
+- **npm package:** [@anthropic-ai/claude-code v2.1.88](https://www.npmjs.com/package/@anthropic-ai/arckhe-claude-code/v/2.1.88)
 - **Official homepage:** [github.com/anthropics/claude-code](https://github.com/anthropics/claude-code)
 
 ## How It Leaked
@@ -122,7 +122,7 @@ src/
 
 ## Disclaimer
 
-All code in this repository is the intellectual property of [Anthropic](https://www.anthropic.com/). This repository is provided for **educational and reference purposes only**. Please refer to Anthropic's [license terms](https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.88) for usage restrictions.
+All code in this repository is the intellectual property of [Anthropic](https://www.anthropic.com/). This repository is provided for **educational and reference purposes only**. Please refer to Anthropic's [license terms](https://www.npmjs.com/package/@anthropic-ai/arckhe-claude-code/v/2.1.88) for usage restrictions.
 
 ## Star History
 
