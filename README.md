@@ -1,4 +1,4 @@
-[![arckhe-claude-code — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-code/)
+[![arckhe-claude-code — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-code/guia/)
 
 
 # Claude Code (Unofficial Source Extraction)
