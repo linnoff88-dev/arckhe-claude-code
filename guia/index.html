@@ -53,16 +53,16 @@
 <header class="hero" id="top"><div class="glow"></div><div class="wrap"><div>
  <span class="chip">Repositório de referência · ARCKHÉ AI</span><h1>Claude Code</h1><p class="lead">Código-fonte extraído, organizado para leitura.</p>
  <div class="cta"><a class="btn" href="guia">Como obter</a><a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-claude-code" target="_blank" rel="noopener">GitHub</a></div>
-</div><figure><img src="assets/banner.png" alt="claude-code — capa ARCKHÉ AI"></figure></div></header>
+</div><figure><img src="https://linnoff88-dev.github.io/arckhe-claude-code/guia/assets/banner.png" alt="claude-code — capa ARCKHÉ AI"></figure></div></header>
 <section id="oque"><div class="wrap">
- <span class="chip">O que é</span><h2>Código-fonte extraído do Claude Code</h2><p class="sub">Um repositório de **referência e estudo**: o código TypeScript extraído do CLI oficial do Claude Code, mantido para leitura. **Não é um repositório oficial da Anthropic.**</p>
+ <span class="chip">O que é</span><h2>Código-fonte extraído do Claude Code</h2><p class="sub">Um repositório de <strong>referência e estudo</strong>: o código TypeScript extraído do CLI oficial do Claude Code, mantido para leitura. <strong>Não é um repositório oficial da Anthropic.</strong></p>
  
- <div class="grid g3"><div class="card"><h3>📦 Fonte extraída</h3><p>Código TypeScript obtido do source map `cli.js.map` do pacote npm publicado.</p></div><div class="card"><h3>🎯 Para leitura</h3><p>O objetivo é facilitar a consulta ao código, sem modificá-lo.</p></div><div class="card"><h3>⚖️ Uso educacional</h3><p>Todo o código pertence à Anthropic; consulte os termos de uso antes de reutilizar.</p></div></div>
+ <div class="grid g3"><div class="card"><h3>📦 Fonte extraída</h3><p>Código TypeScript obtido do source map <code>cli.js.map</code> do pacote npm publicado.</p></div><div class="card"><h3>🎯 Para leitura</h3><p>O objetivo é facilitar a consulta ao código, sem modificá-lo.</p></div><div class="card"><h3>⚖️ Uso educacional</h3><p>Todo o código pertence à Anthropic; consulte os termos de uso antes de reutilizar.</p></div></div>
  
  
  
 </div></section><section id="vazou"><div class="wrap">
- <span class="chip">Como vazou</span><h2>O source map que expôs o código</h2><p class="sub">O pacote npm publicado incluía `cli.js.map` com o campo `sourcesContent`, contendo os arquivos `.ts`/`.tsx` originais que foram empacotados no `cli.js`.</p>
+ <span class="chip">Como vazou</span><h2>O source map que expôs o código</h2><p class="sub">O pacote npm publicado incluía <code>cli.js.map</code> com o campo <code>sourcesContent</code>, contendo os arquivos <code>.ts</code>/<code>.tsx</code> originais que foram empacotados no <code>cli.js</code>.</p>
  <p>A descoberta foi anunciada por <strong>Chaofan Shou (@Fried_rice)</strong> em 31 de março de 2026. O conteúdo do mapa permitiu reconstruir a base de código de forma direta.</p><pre><span class="c"># arquivo presente no pacote publicado</span>
 cli.js.map  →  sourcesContent  →  *.ts / *.tsx originais</pre>
  
@@ -85,7 +85,7 @@ cli.js.map  →  sourcesContent  →  *.ts / *.tsx originais</pre>
 cd arckhe-claude-code</pre></div></div><div class="step"><div class="b">2</div><div><h3>Extrair do npm</h3><p>Baixe o pacote e descompacte o source map.</p><pre>mkdir claude-code-extract && cd claude-code-extract
 npm pack @anthropic-ai/claude-code@2.1.88
 tar -xzf anthropic-ai-claude-code-2.1.88.tgz
-cd package</pre></div></div><div class="step"><div class="b">3</div><div><h3>Rodar o script de extração</h3><p>Crie `unpack.mjs` com a leitura de `cli.js.map` e grave os arquivos em `unpacked/`.</p><pre>import { readFileSync, writeFileSync, mkdirSync } from "fs";
+cd package</pre></div></div><div class="step"><div class="b">3</div><div><h3>Rodar o script de extração</h3><p>Crie <code>unpack.mjs</code> com a leitura de <code>cli.js.map</code> e grave os arquivos em <code>unpacked/</code>.</p><pre>import { readFileSync, writeFileSync, mkdirSync } from "fs";
 import { dirname, join } from "path";
 
 const mapFile = join(import.meta.dirname, "cli.js.map");
@@ -106,7 +106,7 @@ node unpack.mjs</pre></div></div><div class="step"><div class="b">4</div><div><h
 # cli/ commands/ components/ services/ tools/ ...</pre></div></div>
  
 </div></section><section id="estrutura"><div class="wrap">
- <span class="chip">Estrutura</span><h2>Organização do código</h2><p class="sub">A árvore abaixo reflete os módulos principais presentes em `src/`.</p>
+ <span class="chip">Estrutura</span><h2>Organização do código</h2><p class="sub">A árvore abaixo reflete os módulos principais presentes em <code>src/</code>.</p>
  <pre>src/
 ├── cli/           # entrada do CLI e parsing de argumentos
 ├── commands/      # implementação dos comandos
@@ -125,7 +125,7 @@ node unpack.mjs</pre></div></div><div class="step"><div class="b">4</div><div><h
  
  
 </div></section><section id="aviso"><div class="wrap">
- <span class="chip">Aviso legal</span><h2>Uso responsável</h2><p class="sub">Este projeto é fornecido apenas para fins **educacionais e de referência**.</p>
+ <span class="chip">Aviso legal</span><h2>Uso responsável</h2><p class="sub">Este projeto é fornecido apenas para fins <strong>educacionais e de referência</strong>.</p>
  
  <div class="grid g3"><div class="card"><h3>©️ Propriedade intelectual</h3><p>O código é de propriedade da Anthropic.</p></div><div class="card"><h3>📄 Termos</h3><p>Consulte a licença do pacote oficial antes de usar o código.</p></div><div class="card"><h3>🤝 Sem endosso</h3><p>Não há afiliação, patrocínio ou suporte da Anthropic.</p></div></div>
  
